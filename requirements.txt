@@ -1,0 +1,8 @@
+
+streamlit==1.66.1
+folium==0.20.0
+streamlit-folium==0.27.4
+timezonefinder==9.2.0
+Pillow==13.0.0
+streamlit-image-coordinates
+streamlit-autorefresh
